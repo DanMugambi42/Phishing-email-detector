@@ -102,3 +102,16 @@ A low-risk result does not guarantee that an email is safe.
 GitHub: [@DanMugambi42](https://github.com/DanMugambi42)
 # Phishing-email-detector
 Python-based phishing email detection application
+## 📸 Screenshots
+
+### PhishGuard Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Email Analysis Report
+![Analysis Report](screenshots/analysis-report.png)
+
+### Incident Reporting
+![Incident Report](screenshots/incident-report.png)
+
+### Security Recommendations
+![Security Recommendations](screenshots/security-recommendations.png)
