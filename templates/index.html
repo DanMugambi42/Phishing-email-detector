@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080f1e">
+    <title>PhishGuard | Email Threat Analyzer</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-icon">🛡️</span>
+            <div>
+                <h2>PhishGuard</h2>
+                <small>EMAIL THREAT INTELLIGENCE</small>
+            </div>
+        </div>
+
+        <span class="status">
+            <span></span> SYSTEM ONLINE
+        </span>
+    </header>
+
+    <main class="container">
+
+        <!-- INTRODUCTION -->
+        <section class="intro">
+            <p class="eyebrow">CYBERSECURITY ANALYSIS TOOL</p>
+
+            <h1>Email Threat Analyzer</h1>
+
+            <p>
+                Inspect suspicious email content and identify
+                potential phishing indicators before interacting
+                with unexpected messages.
+            </p>
+        </section>
+
+        <!-- EMAIL ANALYZER -->
+        <section class="analyzer card">
+
+            <div class="section-heading">
+                <h2><span>01</span> Email Inspection</h2>
+                <small>CONTENT ANALYSIS</small>
+            </div>
+
+            <form method="POST">
+
+                <label for="email">EMAIL CONTENT</label>
+
+                <textarea
+                    id="email"
+                    name="email"
+                    placeholder="Paste your suspicious email content here..."
+                    required>{{ email }}</textarea>
+
+                <div class="form-footer">
+
+                    <small>
+                        Your email will be checked for suspicious indicators.
+                    </small>
+
+                    <button type="submit">
+                        Analyze Email →
+                    </button>
+
+                </div>
+
+            </form>
+        </section>
+
+        <!-- RESULTS -->
+        {% if result %}
+
+        <section class="results">
+
+            <div class="section-heading">
+                <h2><span>02</span> Analysis Report</h2>
+                <small>SCAN COMPLETE</small>
+            </div>
+
+            <!-- SUMMARY CARDS -->
+            <div class="summary-grid">
+
+                <div class="metric card">
+                    <small>RISK SCORE</small>
+
+                    <div class="score">
+                        {{ result.score }}<span>/100</span>
+                    </div>
+                </div>
+
+                <div class="metric card">
+                    <small>THREAT LEVEL</small>
+
+                    <div class="risk risk-{{ result.risk|lower }}">
+                        {{ result.risk }}
+                    </div>
+                </div>
+
+                <div class="metric card">
+                    <small>INDICATORS FOUND</small>
+
+                    <div class="score">
+                        {{ result.findings|length }}
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- FINDINGS -->
+            <div class="card report-section">
+
+                <h3>Detection Findings</h3>
+
+                <ul class="findings">
+
+                    {% for finding in result.findings %}
+                    <li>{{ finding }}</li>
+                    {% endfor %}
+
+                </ul>
+
+            </div>
+
+            <!-- RECOMMENDATIONS -->
+            <div class="card report-section">
+
+                <h3>Security Recommendations</h3>
+
+                <ul class="recommendations">
+
+                    {% for recommendation in result.recommendations %}
+                    <li>{{ recommendation }}</li>
+                    {% endfor %}
+
+                </ul>
+
+            </div>
+
+            <!-- INCIDENT REPORTING -->
+            <div class="card report-section incident-report">
+
+                <h3>Incident Reporting</h3>
+
+                <p>
+                    Generate a downloadable incident report containing
+                    the threat assessment, detection findings and
+                    recommended security actions.
+                </p>
+
+                <form action="/report" method="POST">
+
+                    <input
+                        type="hidden"
+                        name="email"
+                        value="{{ email|e }}"
+                    >
+
+                    <button type="submit">
+                        Download Incident Report ↓
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        {% endif %}
+
+        <!-- DISCLAIMER -->
+        <p class="disclaimer">
+            Educational cybersecurity tool. A low-risk result does
+            not guarantee that an email is safe. Always verify
+            suspicious messages independently.
+        </p>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        PHISHGUARD © 2026 | BUILT FOR CYBERSECURITY LEARNING
+    </footer>
+
+</body>
+</html>

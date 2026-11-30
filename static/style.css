@@ -1,0 +1,324 @@
+
+/* =================================
+   PHISHGUARD - CYBERSECURITY UI
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Inter, Arial, sans-serif;
+    background: #080f1e;
+    color: #e2e8f0;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #0d1729;
+    border-bottom: 1px solid #1e3049;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    font-size: 32px;
+}
+
+.brand h2 {
+    color: #38bdf8;
+    font-size: 21px;
+}
+
+.brand small {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #8294ad;
+}
+
+.status {
+    font-size: 11px;
+    color: #4ade80;
+    letter-spacing: 1px;
+}
+
+.status span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #4ade80;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1050px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+.intro {
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #38bdf8;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.intro h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+    color: #f8fafc;
+}
+
+.intro p:last-child {
+    color: #94a3b8;
+    line-height: 1.7;
+}
+
+/* CARDS */
+
+.card {
+    background: #101d32;
+    border: 1px solid #223651;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 18px;
+}
+
+.section-heading h2 span {
+    color: #38bdf8;
+    margin-right: 8px;
+}
+
+.section-heading small,
+.metric small {
+    color: #71849e;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* EMAIL INPUT */
+
+label {
+    display: block;
+    font-size: 11px;
+    color: #a5b4c9;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 190px;
+    background: #080f1e;
+    border: 1px solid #29415e;
+    border-radius: 8px;
+    padding: 18px;
+    color: #e2e8f0;
+    font-size: 14px;
+    line-height: 1.7;
+    resize: vertical;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 2px #38bdf822;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.form-footer small {
+    color: #71849e;
+}
+
+/* BUTTON */
+
+button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 7px;
+    background: #0284c7;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #0369a1;
+    transform: translateY(-1px);
+}
+
+/* ANALYSIS RESULTS */
+
+.results {
+    margin-top: 40px;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.metric small {
+    display: block;
+    margin-bottom: 18px;
+}
+
+.score {
+    font-size: 32px;
+    font-weight: bold;
+    color: #f8fafc;
+}
+
+.score span {
+    font-size: 14px;
+    color: #71849e;
+}
+
+/* RISK LEVELS */
+
+.risk {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.risk-high {
+    color: #f87171;
+}
+
+.risk-medium {
+    color: #fbbf24;
+}
+
+.risk-low {
+    color: #4ade80;
+}
+
+/* FINDINGS AND RECOMMENDATIONS */
+
+.report-section {
+    margin-top: 16px;
+}
+
+.report-section h3 {
+    margin-bottom: 18px;
+    color: #38bdf8;
+}
+
+.report-section ul {
+    list-style: none;
+}
+
+.report-section li {
+    padding: 12px 0;
+    border-bottom: 1px solid #223651;
+    color: #bdc9d9;
+    line-height: 1.6;
+}
+
+.report-section li:last-child {
+    border-bottom: none;
+}
+
+.findings li::before {
+    content: "⚠ ";
+    color: #fbbf24;
+}
+
+.recommendations li::before {
+    content: "✓ ";
+    color: #4ade80;
+}
+
+/* DISCLAIMER */
+
+.disclaimer {
+    margin-top: 25px;
+    text-align: center;
+    color: #71849e;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    font-size: 10px;
+    letter-spacing: 1px;
+    border-top: 1px solid #1e3049;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+    .topbar {
+        padding: 18px 20px;
+    }
+
+    .container {
+        margin: 35px auto;
+    }
+
+    .intro h1 {
+        font-size: 28px;
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-footer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .section-heading small {
+        display: none;
+    }
+}
