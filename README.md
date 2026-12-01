@@ -1,11 +1,11 @@
 
-# 🛡️ PhishGuard – Email Threat Analyzer
+# PhishGuard – Email Threat Analyzer
 
 PhishGuard is a Python-based cybersecurity project designed to analyze suspicious email content and identify potential phishing indicators.
 
 The application uses heuristic-based detection techniques to assess email content, calculate a risk score, classify threat levels, and provide security recommendations.
 
-## 🚀 Features
+##  Features
 
 - Suspicious keyword detection
 - URL extraction and inspection
@@ -17,7 +17,7 @@ The application uses heuristic-based detection techniques to assess email conten
 - Security recommendations
 - Downloadable CSV incident reports
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Flask
@@ -26,7 +26,7 @@ The application uses heuristic-based detection techniques to assess email conten
 - Regular Expressions
 - Git and GitHub
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the repository
 
@@ -60,7 +60,7 @@ Visit:
 http://127.0.0.1:5000
 ```
 
-## 🔍 How It Works
+## How It Works
 
 1. Paste suspicious email content into the analyzer.
 2. PhishGuard examines the content for potential phishing indicators.
@@ -69,7 +69,7 @@ http://127.0.0.1:5000
 5. Security recommendations are displayed.
 6. A downloadable CSV incident report can be generated.
 
-## 📊 Risk Classification
+## Risk Classification
 
 | Score | Threat Level |
 |---|---|
@@ -77,17 +77,17 @@ http://127.0.0.1:5000
 | 30–59 | Medium |
 | 60–100 | High |
 
-## 🎯 Project Objective
+## Project Objective
 
 This project was developed to strengthen practical cybersecurity skills in threat detection, email security, Python programming, and security incident reporting.
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 PhishGuard is an educational cybersecurity tool that uses heuristic-based analysis. It does not guarantee accurate phishing detection and does not replace professional email security solutions.
 
 A low-risk result does not guarantee that an email is safe.
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Email header analysis
 - SPF, DKIM, and DMARC checks
@@ -95,14 +95,14 @@ A low-risk result does not guarantee that an email is safe.
 - Analysis history and incident tracking
 - Enhanced URL reputation checks
 
-## 👨‍💻 Author
+## Author
 
 **Dan Mugambi**
 
 GitHub: [@DanMugambi42](https://github.com/DanMugambi42)
 # Phishing-email-detector
 Python-based phishing email detection application
-## 📸 Screenshots
+## Screenshots
 
 ### PhishGuard Dashboard
 ![Dashboard](screenshots/dashboard.png)
